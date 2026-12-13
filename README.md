@@ -1,14 +1,22 @@
 
+<<<<<<< HEAD
 # 💸 Split & Share
 
 ### Smart Expense Management & Bill Splitting System
 
 Split & Share is a responsive web application designed to simplify group expense management. It allows users to add participants, record shared expenses, calculate individual contributions, and track outstanding balances.
+=======
+# 💸 SplitWise Hub
+
+A smart and responsive expense management application
+that simplifies group expenses and bill splitting.
+>>>>>>> 6c7b9c6b2a4063b8dd1c73b2dd9fe6ff71932fce
 
 ## 🚀 Features
 
 - Dynamic participant management
 - Group expense tracking
+<<<<<<< HEAD
 - Equal bill splitting
 - Selective participant-based splitting
 - Automatic individual share calculation
@@ -81,6 +89,28 @@ Clone the repository:
 Navigate to the project directory:
 
     cd Split-and-Share
+=======
+- Automatic bill splitting
+- Selective participant-based expense sharing
+- Individual contribution calculation
+- Real-time balance tracking
+- Expense history and deletion
+- Duplicate participant validation
+- Responsive and minimalist interface
+- Indian Rupee currency support
+
+## 🛠️ Technology Stack
+
+- React.js
+- JavaScript
+- Vite
+- HTML5
+- CSS3
+- Lucide React
+- ESLint
+
+## ⚙️ Installation
+>>>>>>> 6c7b9c6b2a4063b8dd1c73b2dd9fe6ff71932fce
 
 Install dependencies:
 
@@ -90,6 +120,7 @@ Start the development server:
 
     npm run dev
 
+<<<<<<< HEAD
 Create a production build:
 
     npm run build
@@ -102,21 +133,55 @@ Create a production build:
 - Travel and vacations
 - Restaurant bill splitting
 - Group events
+=======
+Generate a production build:
+
+    npm run build
+
+## 📁 Project Structure
+
+    src/
+    ├── components/
+    │   ├── Navbar.jsx
+    │   ├── ExpenseForm.jsx
+    │   ├── ExpenseList.jsx
+    │   ├── PersonCard.jsx
+    │   └── Summary.jsx
+    ├── App.jsx
+    ├── App.css
+    ├── index.css
+    └── main.jsx
+
+## 🎯 Use Cases
+
+- Group trips and vacations
+- Shared accommodation
+- College students
+- Restaurant bill splitting
+- Group events and outings
+>>>>>>> 6c7b9c6b2a4063b8dd1c73b2dd9fe6ff71932fce
 
 ## 🔮 Future Enhancements
 
 - User authentication
 - Database integration
 - Persistent expense storage
+<<<<<<< HEAD
 - Payment settlement recommendations
 - UPI payment integration
 - Expense analytics and visualization
 - PDF and CSV report generation
 - Shareable expense summaries
+=======
+- UPI payment integration
+- Expense analytics
+- PDF and CSV export
+>>>>>>> 6c7b9c6b2a4063b8dd1c73b2dd9fe6ff71932fce
 - Multi-currency support
 
 ## 📌 Current Limitations
 
+<<<<<<< HEAD
 The current version is a frontend application.
 Expense data is stored in React state and resets
 when the page is refreshed.
@@ -135,3 +200,15 @@ GitHub: https://github.com/Anamika-67
 ---
 
 Split expenses. Share memories.
+=======
+The application currently operates on the frontend.
+Expense data resets when the page is refreshed.
+
+## 📜 License
+
+This project is licensed under the MIT License.
+
+---
+
+Simplifying shared expenses, one split at a time.
+>>>>>>> 6c7b9c6b2a4063b8dd1c73b2dd9fe6ff71932fce
